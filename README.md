@@ -115,4 +115,4 @@ A vector database stores data as **embeddings**, which are lists of numbers that
 - **Name:** Jitesh Jhamnani
 - **Resume:** [View Resume](https://drive.google.com/file/d/1yHAqZG-NEx-40DIrClgRUJnKsGM68ADh/view?usp=sharing)
 - **Coding Profile:** [LeetCode](https://leetcode.com/u/Enthusiast_2004/)
-- **GitHub:** [AccuKnox_Assignment](https://github.com/jiteshjhamnani/AccuKnox_Assignment)
+- **GitHub:** [Profile](https://github.com/jiteshjhamnani)
